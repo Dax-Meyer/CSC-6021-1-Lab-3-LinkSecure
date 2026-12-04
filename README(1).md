@@ -174,6 +174,12 @@ The project models concepts relevant to security operations centers (SOCs), secu
 - AI-assisted incident prioritization and security report generation.
 - Integration with external security monitoring systems.
 
+## Youtube
+- https://youtu.be/SrXF_QjVJo4?si=af8PMLYkLKmbxHKl
+
+## LinkedIn
+- https://lnkd.in/p/gPHShrkk
+
 ## Conclusion
 
 LinkSecure demonstrates how fundamental data structures can provide the foundation for more advanced cybersecurity applications. By combining reusable C++ components, event management, checksum verification, persistent storage, and defensive programming, the project illustrates the importance of balancing software reliability, computational efficiency, and extensibility.
