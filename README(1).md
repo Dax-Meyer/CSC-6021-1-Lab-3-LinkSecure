@@ -26,20 +26,6 @@ LinkSecure separates generic data structures from domain-specific security funct
 | `LinkSecureHash` | Generates simplified checksums and verifies event chains. |
 | `LinkSecureFile` | Handles saving and loading security records. |
 
-```mermaid
-classDiagram
-    Stack *-- LinkedList : owns
-    Queue *-- LinkedList : owns
-    LinkedList *-- Node : manages
-    Node *-- LinkSecure : when instantiated with LinkSecure
-    LinkSecureHash ..> LinkedList : uses
-    LinkSecureHash ..> LinkSecure : uses
-    LinkSecureFile ..> LinkedList : uses
-    LinkSecureFile ..> LinkSecure : uses
-```
-
-The diagram represents the class design. The standalone priority queue and stack menu demonstrations use linked list operations directly in the previously reviewed menu implementation.
-
 ## Data Structures and Algorithms
 
 ### Singly Linked List
